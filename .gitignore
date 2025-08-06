@@ -1,0 +1,9 @@
+﻿**/venv/
+**/__pycache__/
+**/*.gguf
+**/*.pyc
+.env
+.vscode/
+.DS_Store
+node_modules/
+dist/

@@ -1,0 +1,135 @@
+Skip to content
+You said:
+angular interview questions 
+ChatGPT said:
+Here’s a categorized list of Angular interview questions commonly asked for 1–3 years of experience, covering core topics like components, data binding, services, routing, lifecycle, RxJS, forms, and performance.
+
+✅ Basic Angular Questions
+What is Angular?
+
+What are components in Angular?
+
+What is a module in Angular?
+
+What is a directive? Difference between structural and attribute directives?
+
+What is data binding? Explain all types.
+
+What is Angular CLI? Why do we use it?
+
+What are decorators in Angular?
+
+What is the difference between ngIf and ngSwitch?
+
+🧩 Component Interaction
+How do you pass data from parent to child component?
+
+How do you send data from child to parent?
+
+What is @Input() and @Output()?
+
+What is ViewChild and ContentChild?
+
+♻️ Lifecycle Hooks
+List all lifecycle hooks in Angular.
+
+What is ngOnInit()? When is it called?
+
+What is ngOnChanges() and when does it fire?
+
+🔄 Data Binding & Templates
+What is interpolation in Angular?
+
+Difference between one-way and two-way binding.
+
+How do you use two-way binding with [(ngModel)]?
+
+What is event binding and how is it done?
+
+🧪 Services & Dependency Injection
+What is a service in Angular?
+
+What is Dependency Injection (DI)? How does Angular use it?
+
+What is the difference between providing a service in a component vs. in a module?
+
+What is the providedIn property in services?
+
+📍 Routing
+How is routing handled in Angular?
+
+What is a router-outlet?
+
+What are route guards? Types of guards in Angular?
+
+What is lazy loading? How is it implemented in Angular?
+
+🧰 Forms (Template-driven vs Reactive)
+What is the difference between template-driven and reactive forms?
+
+How do you validate forms in Angular?
+
+How do you dynamically create forms using FormGroup and FormControl?
+
+What is FormBuilder?
+
+⚙️ RxJS and Observables
+What is RxJS? How is it used in Angular?
+
+What is an Observable? How is it different from a Promise?
+
+What are common RxJS operators you have used?
+
+What is Subject and how is it different from BehaviorSubject?
+
+🧠 Advanced Angular Concepts
+What is change detection?
+
+What is the difference between ngOnInit and constructor?
+
+What is the async pipe and why is it used?
+
+What is Angular Universal?
+
+What is the purpose of ngZone?
+
+🚀 Performance & Optimization
+How do you improve Angular app performance?
+
+What is trackBy in *ngFor and why is it important?
+
+What is Ahead-of-Time (AOT) compilation?
+
+What are pure and impure pipes?
+
+How do you lazy load a module in Angular?
+
+🔒 Security
+How do you prevent XSS in Angular?
+
+What is DOM sanitization in Angular?
+
+👨‍💻 Real-World/Scenario-Based
+How do you share data between unrelated components?
+
+How do you handle global error handling in Angular?
+
+How would you implement a loader for HTTP requests in Angular?
+
+If you want, I can also:
+
+Provide answers to each question.
+
+Share real-world coding examples.
+
+Conduct a mock interview.
+
+Give you project-based Angular tasks for practice.
+
+Would you like answers for any specific section or questions?
+
+
+
+
+No file chosenNo file chosen
+ChatGPT can make mistakes. Check important info. See Cookie Preferences.

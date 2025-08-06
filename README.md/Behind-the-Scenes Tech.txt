@@ -1,0 +1,75 @@
+| Step | What You Do                | What’s Happening Technically                            |
+| ---- | -------------------------- | ------------------------------------------------------- |
+| 1    | Upload PDF                 | Flask receives file                                     |
+| 2    | Break into chunks          | LangChain + PyPDFLoader split text                      |
+| 3    | Convert to meaning vectors | OpenAI Embedding API                                    |
+| 4    | Store in smart memory      | FAISS vector store                                      |
+| 5    | Ask a question             | Flask API receives question                             |
+| 6    | Find similar paragraphs    | FAISS retrieves relevant chunks                         |
+| 7    | Get smart answer           | ChatGPT (via LangChain) answers using chunks + question |
+| 8    | Show you the answer        | Flask returns JSON response                             |
+
+
+
+PDF → Split → Embed → Store in FAISS
+                   ↑
+Question → Embed → Search FAISS → Relevant Chunks
+                   ↓
+     Chunks + Question → ChatGPT → Answer
+
+
+🧩 Step-by-Step Breakdown
+🔹 STEP 1: You upload a PDF
+You click a button or use an API to upload your document.
+
+Example: CompanyPolicy.pdf
+
+🔹 STEP 2: PDF gets broken into chunks
+The system splits the document into small parts (paragraphs or pages).
+
+Why? Because big files are hard for AI to process at once. Chunks are easier to understand.
+
+📘 CompanyPolicy.pdf → [Chunk 1, Chunk 2, Chunk 3, ...]
+
+🔹 STEP 3: Each chunk is converted into a “meaning vector”
+The AI doesn’t understand text like humans do.
+
+So each paragraph is turned into a vector (a list of numbers), which captures its meaning.
+
+✏️ Think of this like a summary fingerprint of that paragraph.
+
+Example:
+"All employees must submit reports weekly." → [0.12, 0.67, -0.03, ...]
+
+This is done by OpenAI’s embedding model (like text-embedding-ada-002).
+
+🔹 STEP 4: All vectors are stored in a smart memory
+All those paragraph vectors are stored in a system called FAISS.
+
+FAISS is like a brain library that helps find similar meanings quickly.
+
+🧠 Like: "Hey! Show me chunks most related to 'report submission rules'"
+
+🔹 STEP 5: You ask a question
+You type:
+"When do I need to submit my reports?"
+
+🔹 STEP 6: System finds related paragraphs
+Your question is also converted into a vector using the same embedding method.
+
+Now FAISS looks for the most similar paragraphs in meaning.
+
+❓“When do I need to submit my reports?” → 🧠 Look up similar meaning →
+Finds chunk like: “Employees must submit reports weekly.”
+
+🔹 STEP 7: ChatGPT reads those chunks + your question
+The relevant chunks + your question are sent to ChatGPT.
+
+It reads them and generates a smart answer.
+
+"Based on the policy, reports should be submitted every week."
+
+🔹 STEP 8: Answer is sent back to you
+You see the answer on screen, or receive it through an API.
+
+✔️ Clean, human-style answer based on actual document content.
